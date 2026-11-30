@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "charter_id": "p4-latent-band-calibration-v1",
+  "experiment_id": "p4-cl-xrd-bo",
+  "framework_version": "0.5.0",
+  "goal": {
+    "question": "Does the revised latent-band synthetic benchmark pass the prespecified baseline-headroom, spectral-predictability, and true-XRD oracle calibration gates?",
+    "hypothesis": "The revised latent-band benchmark can support a meaningful later test of learned XRD if all three calibration gates pass.",
+    "objective": {
+      "name": "paired_oracle_benefit",
+      "direction": "maximize"
+    }
+  },
+  "inputs": {
+    "seed": [
+      260401,
+      260408
+    ]
+  },
+  "initial_dataset": null,
+  "observations": [
+    "composition_regret",
+    "paired_oracle_regret",
+    "randomized_oracle_regret",
+    "paired_oracle_benefit",
+    "paired_vs_randomized",
+    "composition_final_regret",
+    "band_prediction_ok",
+    "acquisition_slots",
+    "property_readings",
+    "spectral_readings"
+  ],
+  "budget": {
+    "max_total_measurements": 8,
+    "max_new_measurements": 8
+  },
+  "policy": {
+    "type": "fixed_schedule",
+    "seed": 260401,
+    "schedule": [
+      {
+        "seed": 260401
+      },
+      {
+        "seed": 260402
+      },
+      {
+        "seed": 260403
+      },
+      {
+        "seed": 260404
+      },
+      {
+        "seed": 260405
+      },
+      {
+        "seed": 260406
+      },
+      {
+        "seed": 260407
+      },
+      {
+        "seed": 260408
+      }
+    ]
+  },
+  "authority": {
+    "execution": "ssh_slurm",
+    "remote_execution": true,
+    "network_access": false,
+    "source_changes": false,
+    "github_writes": false
+  },
+  "execution": {
+    "backend": "ssh_slurm",
+    "score": "score_calibration.py"
+  }
+}

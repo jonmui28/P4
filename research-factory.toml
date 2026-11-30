@@ -1,0 +1,19 @@
+[project]
+experiment_id = "p4-cl-xrd-bo"
+framework_version = "0.5.0"
+
+[measurement]
+command = ["{python}", "measurement.py", "{request}", "{response}"]
+timeout_seconds = 120
+# List any additional project-local code or data files imported by measurement.py.
+source_files = ["p4_benchmark.py", "p4_policy.py"]
+
+[mlflow]
+tracking_uri = "http://127.0.0.1:5002"
+experiment_name = "P4"
+
+# Enable per-problem GitHub experiment issues by filling in these settings.
+# For campaigns, also set authority.github_writes = true before approval.
+# [experiment_tracking]
+# repository = "owner/problem-repo"
+# mlflow_url = "http://127.0.0.1:5002"

@@ -1,0 +1,5 @@
+# P4 latent-band calibration measurement interface
+
+Implement only the factory adapter. The project-local p4_latent_band.run_seed(seed: int) runs exactly one reviewed calibration block. The eight scheduled seeds are the closed integer set 260401 through 260408, inclusive. One block has three 20-slot arms (composition-only, paired oracle and independent-anchor null oracle), and a prediction diagnostic from the first twelve composition-only points. Only the local runner implements these steps.
+
+Read input and output JSON paths from argv. Require schema_version to be the JSON integer 1 and inputs.seed to be an actual JSON integer in the allowed set. Reject anything else before running the function. Preserve the original measurement_id unchanged. Call run_seed exactly once and retain every returned dictionary key, including observations and nested diagnostics, in the response alongside the original measurement_id. Validate that observations is a dictionary of finite numeric (non-boolean) metrics. Serialize strict JSON with allow_nan=False. The adapter has no launch, network, or follow-up logic. This charter has no learned or holdback arms.

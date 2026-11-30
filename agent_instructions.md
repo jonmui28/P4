@@ -1,0 +1,7 @@
+# P4 agent guidance
+
+TODO: Describe domain-specific checks for method review, interpretation limits, confounders, and follow-up proposals. Keep these instructions in the project repository; the factory's `agents/` files describe only reusable roles.
+
+The executable measurement must live in `measurement.py`. The approved charter
+sets bounds, observations, budget, and policy. Written guidance alone cannot
+authorize an experiment.

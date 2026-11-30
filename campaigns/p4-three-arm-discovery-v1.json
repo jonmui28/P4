@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "charter_id": "p4-three-arm-discovery-v1",
+  "experiment_id": "p4-cl-xrd-bo",
+  "framework_version": "0.5.0",
+  "goal": {
+    "question": "In P4 discovery, does informative acquired XRD reduce mean adaptive simple regret versus composition-only BO and the matched independent-anchor XRD control?",
+    "hypothesis": "Paired XRD reduces regret relative to the composition-only baseline and the randomized-XRD control across the six discovery seed blocks.",
+    "objective": {
+      "name": "paired_benefit",
+      "direction": "maximize"
+    }
+  },
+  "inputs": {
+    "seed": [
+      1101,
+      1106
+    ]
+  },
+  "observations": [
+    "baseline_regret",
+    "paired_regret",
+    "randomized_regret",
+    "paired_benefit",
+    "randomized_benefit",
+    "paired_vs_randomized",
+    "acquisition_slots"
+  ],
+  "initial_dataset": null,
+  "budget": {
+    "max_total_measurements": 6,
+    "max_new_measurements": 6
+  },
+  "policy": {
+    "type": "fixed_schedule",
+    "seed": 1101,
+    "schedule": [
+      {
+        "seed": 1101
+      },
+      {
+        "seed": 1102
+      },
+      {
+        "seed": 1103
+      },
+      {
+        "seed": 1104
+      },
+      {
+        "seed": 1105
+      },
+      {
+        "seed": 1106
+      }
+    ]
+  },
+  "authority": {
+    "execution": "ssh_slurm",
+    "remote_execution": true,
+    "network_access": false,
+    "source_changes": false,
+    "github_writes": false
+  },
+  "execution": {
+    "backend": "ssh_slurm",
+    "score": "score_discovery.py"
+  }
+}
