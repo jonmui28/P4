@@ -14,5 +14,6 @@
 | Synthetic D measured-XRD pairing replay | Intact XRD pairing outperformed shuffling for PCA and NMF in both diagnostic cohorts. | [Summary](experiments/p4-measured-xrd-pairing-replay-v1.md) · [GitHub issue #10](https://github.com/jonmui28/P4/issues/10) |
 | Synthetic D sequential XRD pairing | Intact XRD beat shuffled XRD. Its +2.51-point gain over composition remained uncertain at the two-point practical threshold. | [Summary](experiments/p4-synthetic-d-sequential-pairing-v1.md) · [GitHub issue #11](https://github.com/jonmui28/P4/issues/11) |
 | PIMA shared-latent replay | The PIMA-inspired encoder missed both progression criteria and trailed PCA plus ridge by 16.73 percentage points. | [Summary](experiments/p4-pima-shared-latent-replay-v1.md) · [GitHub issue #12](https://github.com/jonmui28/P4/issues/12) |
+| PIMA property-head diagnostic | The trained property head made next-choice regret worse for both encoders after all 960 archived GP choices were reproduced. | [Summary](experiments/p4-pima-property-head-replay-v1.md) · [GitHub issue #13](https://github.com/jonmui28/P4/issues/13) |
 
 The experiment issues and reports link to the corresponding MLflow records.
