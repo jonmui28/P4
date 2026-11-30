@@ -1,0 +1,73 @@
+{
+  "schema_version": 2,
+  "charter_id": "p4-latent-band-matched-replay-v1",
+  "experiment_id": "p4-cl-xrd-bo",
+  "framework_version": "0.5.0",
+  "measurement_unit": "replay_block",
+  "goal": {
+    "question": "On matched archived composition-only states, does the paired true-XRD rule change next-candidate choices, and do those choices yield more immediate gain than composition-only and randomized true-XRD?",
+    "objective": {
+      "name": "verified_states",
+      "direction": "maximize"
+    }
+  },
+  "inputs": {
+    "seed": [
+      260401,
+      260408
+    ]
+  },
+  "initial_dataset": null,
+  "observations": [
+    "verified_states",
+    "scored_states",
+    "choice_evaluations",
+    "new_acquisitions",
+    "missing_states"
+  ],
+  "budget": {
+    "max_total_measurements": 8,
+    "max_new_measurements": 8
+  },
+  "policy": {
+    "type": "fixed_schedule",
+    "seed": 260401,
+    "schedule": [
+      {
+        "seed": 260401
+      },
+      {
+        "seed": 260402
+      },
+      {
+        "seed": 260403
+      },
+      {
+        "seed": 260404
+      },
+      {
+        "seed": 260405
+      },
+      {
+        "seed": 260406
+      },
+      {
+        "seed": 260407
+      },
+      {
+        "seed": 260408
+      }
+    ]
+  },
+  "authority": {
+    "execution": "ssh_slurm",
+    "remote_execution": true,
+    "network_access": false,
+    "source_changes": false,
+    "github_writes": true
+  },
+  "execution": {
+    "backend": "ssh_slurm",
+    "score": "score_replay.py"
+  }
+}

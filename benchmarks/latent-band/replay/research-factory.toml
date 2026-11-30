@@ -1,0 +1,12 @@
+[project]
+experiment_id = "p4-cl-xrd-bo"
+framework_version = "0.5.0"
+
+[measurement]
+command = ["{python}", "measurement.py", "{request}", "{response}"]
+timeout_seconds = 120
+source_files = ["p4_benchmark.py", "p4_policy.py", "p4_latent_band.py", "p4_replay.py", "runs/input/calibration-histories.json"]
+
+[mlflow]
+tracking_uri = "http://127.0.0.1:5002"
+experiment_name = "P4"

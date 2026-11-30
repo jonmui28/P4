@@ -1,0 +1,3 @@
+# P4 matched-state replay adapter
+
+Write only the command-line wrapper for one fixed retrospective block. Import p4_replay.run_seed(seed) and call it exactly once after validating the request. Use argv for input and output paths, require integer schema_version 1, require integer inputs.seed in 260401 through 260408, and preserve measurement_id exactly. Forward every returned key, including finite numeric observations and nested audit details, in strict JSON with allow_nan=False. Do not reimplement the simulator, execute new acquisitions, or add any remote or follow-up logic. The replay module owns the computation and archive validation.
