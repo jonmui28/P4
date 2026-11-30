@@ -1,0 +1,3 @@
+[experiment_tracking]
+repository = "jonmui28/P4"
+mlflow_url = "http://127.0.0.1:5002"

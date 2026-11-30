@@ -1,0 +1,12 @@
+[project]
+experiment_id = "p4-cl-xrd-bo"
+framework_version = "0.5.0"
+
+[measurement]
+command = ["{python}", "measurement.py", "{request}", "{response}"]
+timeout_seconds = 600
+source_files = ["runs/input/holdback.npz", "runs/input/manifest.json", "runs/input/transfer_score.py", "runs/input/worker/sd_policy.py", "runs/input/worker/sd_study.py", "runs/input/worker/score.py"]
+
+[mlflow]
+tracking_uri = "http://127.0.0.1:5002"
+experiment_name = "P4"

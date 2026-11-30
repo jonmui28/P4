@@ -1,0 +1,88 @@
+{
+  "schema_version": 2,
+  "charter_id": "p4-synthetic-d-transfer-development-v2",
+  "experiment_id": "p4-cl-xrd-bo",
+  "framework_version": "0.5.0",
+  "goal": {
+    "question": "Do the Stage 1 PCA and NMF policies lower normalized BO regret across the four qualified Synthetic D development libraries? Each of twelve factory steps runs a matched start across all four libraries.",
+    "hypothesis": "History-fitted XRD coordinates improve mean adaptive simple regret over composition-only across the crossed development phase maps and property landscapes.",
+    "objective": {
+      "name": "mean_xrd_benefit",
+      "direction": "maximize"
+    }
+  },
+  "inputs": {
+    "start": [
+      0,
+      11
+    ]
+  },
+  "initial_dataset": null,
+  "observations": [
+    "mean_xrd_benefit",
+    "nmf_vs_pca",
+    "pca_vs_composition",
+    "nmf_vs_composition",
+    "scheduled_slots",
+    "computed_slots",
+    "oracle_swaps",
+    "physical_measurements"
+  ],
+  "budget": {
+    "max_total_measurements": 12,
+    "max_new_measurements": 12
+  },
+  "policy": {
+    "type": "fixed_schedule",
+    "seed": 19019869,
+    "schedule": [
+      {
+        "start": 0
+      },
+      {
+        "start": 1
+      },
+      {
+        "start": 2
+      },
+      {
+        "start": 3
+      },
+      {
+        "start": 4
+      },
+      {
+        "start": 5
+      },
+      {
+        "start": 6
+      },
+      {
+        "start": 7
+      },
+      {
+        "start": 8
+      },
+      {
+        "start": 9
+      },
+      {
+        "start": 10
+      },
+      {
+        "start": 11
+      }
+    ]
+  },
+  "authority": {
+    "execution": "ssh_slurm",
+    "remote_execution": true,
+    "network_access": false,
+    "source_changes": false,
+    "github_writes": true
+  },
+  "execution": {
+    "backend": "ssh_slurm",
+    "score": "score_transfer.py"
+  }
+}

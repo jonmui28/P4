@@ -1,0 +1,7 @@
+# Fixed-history interpolation of the predicted XRD mean
+
+Use 192 verified development and opened-holdback histories at 10 and 19 observations. Use archived model seed 100 for PCA and NMF as the single shared seed label, giving 384 representation histories. Reconstruct the pinned fits and the archived ridge baseline before scoring. Triangulate observed compositions sorted by candidate row ID with SciPy 1.17.1 and Qhull options Qbb Qc Qz Q12. Use barycentric feature interpolation on triangles and their boundaries. Fall back to the same ridge features outside the hull or if triangulation fails. The changed-coordinate tolerance is 1e-10 in normalized feature space.
+
+Compare the original ridge, interpolated mean with ridge deviation, interpolated mean and deviation, and evaluator-only oracle mean with ridge deviation. Score incumbent-beating gains in the archive's property units. Estimate matched differences within cohorts using 10,000 joint start-block bootstrap draws with seed 1729. Preserve fallback and already-optimal histories in the primary estimates and log hull coverage, feature RMSE, Kendall tau-b agreement with the oracle and effects below the optimum.
+
+Advance a mean-only policy to trajectory testing if the development gain has a positive lower paired bound, the opened-cohort point estimate is positive, and development feature RMSE and oracle-ranking agreement improve. Report incremental deviation effects separately. This uses 1,536 retrospective arm evaluations and zero new acquisitions.

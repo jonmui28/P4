@@ -1,0 +1,12 @@
+[project]
+experiment_id = "p4-cl-xrd-bo"
+framework_version = "0.5.0"
+
+[measurement]
+command = ["{python}", "measurement.py", "{request}", "{response}"]
+timeout_seconds = 450
+source_files = ["sd_policy.py", "sd_study.py", "starts.json", "runs/input/synthetic-d.npz", "runs/input/oracle-structure.npz"]
+
+[mlflow]
+tracking_uri = "http://127.0.0.1:5002"
+experiment_name = "P4"

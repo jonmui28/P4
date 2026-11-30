@@ -1,0 +1,87 @@
+{
+  "schema_version": 2,
+  "charter_id": "p4-synthetic-d-ablation-v1",
+  "experiment_id": "p4-cl-xrd-bo",
+  "framework_version": "0.5.0",
+  "goal": {
+    "question": "Does history-fitted NMF improve Bayesian optimization over two-component PCA on the fixed Synthetic D archive, after matching initial designs, model seeds, and the acquisition pipeline? Each of the 12 factory steps is one matched start block.",
+    "hypothesis": "The NMF representation lowers mean range-normalized simple regret relative to PCA over adaptive evaluations 11\u00e2\u20ac\u201c60.",
+    "objective": {
+      "name": "nmf_vs_pca",
+      "direction": "maximize"
+    }
+  },
+  "inputs": {
+    "start": [
+      0,
+      11
+    ]
+  },
+  "initial_dataset": null,
+  "observations": [
+    "nmf_vs_pca",
+    "pca_vs_composition",
+    "nmf_vs_composition",
+    "scheduled_slots",
+    "computed_slots",
+    "oracle_swaps",
+    "physical_measurements"
+  ],
+  "budget": {
+    "max_total_measurements": 12,
+    "max_new_measurements": 12
+  },
+  "policy": {
+    "type": "fixed_schedule",
+    "seed": 20261130,
+    "schedule": [
+      {
+        "start": 0
+      },
+      {
+        "start": 1
+      },
+      {
+        "start": 2
+      },
+      {
+        "start": 3
+      },
+      {
+        "start": 4
+      },
+      {
+        "start": 5
+      },
+      {
+        "start": 6
+      },
+      {
+        "start": 7
+      },
+      {
+        "start": 8
+      },
+      {
+        "start": 9
+      },
+      {
+        "start": 10
+      },
+      {
+        "start": 11
+      }
+    ]
+  },
+  "authority": {
+    "execution": "ssh_slurm",
+    "remote_execution": true,
+    "network_access": false,
+    "source_changes": false,
+    "github_writes": true
+  },
+  "execution": {
+    "backend": "ssh_slurm",
+    "score": "score.py"
+  }
+}

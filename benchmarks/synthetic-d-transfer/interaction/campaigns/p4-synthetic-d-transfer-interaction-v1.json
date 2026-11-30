@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "charter_id": "p4-synthetic-d-transfer-interaction-v1",
+  "experiment_id": "p4-cl-xrd-bo",
+  "framework_version": "0.5.0",
+  "measurement_unit": "replay_block",
+  "goal": {
+    "question": "On the 12 archived common starts, does changing the property landscape from p1 to p2 affect the benefit of XRD differently between phase maps m1 and m2?",
+    "hypothesis": "The paired interaction is positive for PCA and NMF, representing a greater benefit increase under m1 than m2.",
+    "objective": {
+      "name": "mean_interaction",
+      "direction": "maximize"
+    }
+  },
+  "inputs": {
+    "start": [
+      0,
+      11
+    ]
+  },
+  "initial_dataset": null,
+  "observations": [
+    "pca_interaction",
+    "nmf_interaction",
+    "mean_interaction",
+    "new_acquisitions"
+  ],
+  "budget": {
+    "max_total_measurements": 12,
+    "max_new_measurements": 12
+  },
+  "policy": {
+    "type": "fixed_schedule",
+    "seed": 19019869,
+    "schedule": [
+      {
+        "start": 0
+      },
+      {
+        "start": 1
+      },
+      {
+        "start": 2
+      },
+      {
+        "start": 3
+      },
+      {
+        "start": 4
+      },
+      {
+        "start": 5
+      },
+      {
+        "start": 6
+      },
+      {
+        "start": 7
+      },
+      {
+        "start": 8
+      },
+      {
+        "start": 9
+      },
+      {
+        "start": 10
+      },
+      {
+        "start": 11
+      }
+    ]
+  },
+  "authority": {
+    "execution": "ssh_slurm",
+    "remote_execution": true,
+    "network_access": false,
+    "source_changes": false,
+    "github_writes": true
+  },
+  "execution": {
+    "backend": "ssh_slurm",
+    "score": "score.py"
+  }
+}
