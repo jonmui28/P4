@@ -12,5 +12,6 @@
 | Synthetic D expected-improvement component replay | Replacing only the GP mean helped on early development histories. The agents selected a deployable mean-coordinate interpolation test. | [Summary](experiments/p4-transfer-ei-component-replay-v1.md) · [GitHub issue #8](https://github.com/jonmui28/P4/issues/8) |
 | Synthetic D observed-only interpolation replay | The interpolation policy missed both advancement criteria. The agents selected a whole-profile permutation control. | [Summary](experiments/p4-transfer-interpolated-mean-replay-v1.md) · [GitHub issue #9](https://github.com/jonmui28/P4/issues/9) |
 | Synthetic D measured-XRD pairing replay | Intact XRD pairing outperformed shuffling for PCA and NMF in both diagnostic cohorts. | [Summary](experiments/p4-measured-xrd-pairing-replay-v1.md) · [GitHub issue #10](https://github.com/jonmui28/P4/issues/10) |
+| Synthetic D sequential XRD pairing | Intact XRD beat shuffled XRD. Its +2.51-point gain over composition remained uncertain at the two-point practical threshold. | [Summary](experiments/p4-synthetic-d-sequential-pairing-v1.md) · [GitHub issue #11](https://github.com/jonmui28/P4/issues/11) |
 
 The experiment issues and reports link to the corresponding MLflow records.

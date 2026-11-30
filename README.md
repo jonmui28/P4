@@ -19,4 +19,6 @@ The discovery charter is under `campaigns/`. The latent-band variant keeps its c
 - [#9 Synthetic D observed-only interpolation replay](experiments/p4-transfer-interpolated-mean-replay-v1.md)
 - [#10 Synthetic D measured-XRD pairing replay](experiments/p4-measured-xrd-pairing-replay-v1.md)
 
+- [#11 Synthetic D sequential XRD pairing](experiments/p4-synthetic-d-sequential-pairing-v1.md)
+
 For each completed experiment, keep its charter, worker, and scorer in the problem repository. Publish a dedicated Markdown report and link it from the numbered issue alongside MLflow. Generated fixture arrays and raw run artifacts are stored locally with the experiment.
