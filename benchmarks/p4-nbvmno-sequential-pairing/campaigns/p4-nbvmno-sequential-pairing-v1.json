@@ -1,0 +1,84 @@
+{
+  "schema_version": 2,
+  "charter_id": "p4-nbvmno-sequential-pairing-v1",
+  "experiment_id": "p4-cl-xrd-bo",
+  "framework_version": "0.5.0",
+  "goal": {
+    "question": "Does correctly paired observed XRD improve restricted time to the archived Nb-V-Mn-O optimum over composition-only and shuffled-XRD policies on fresh starts?",
+    "hypothesis": "Two-PC PCA with fixed ridge and intact XRD pairing reaches the archived target faster than both comparators.",
+    "objective": {
+      "name": "completed_trajectories",
+      "direction": "maximize"
+    }
+  },
+  "inputs": {
+    "batch": [
+      0,
+      11
+    ]
+  },
+  "initial_dataset": null,
+  "observations": [
+    "completed_trajectories",
+    "archived_slots",
+    "physical_measurements"
+  ],
+  "budget": {
+    "max_total_measurements": 12,
+    "max_new_measurements": 12
+  },
+  "policy": {
+    "type": "fixed_schedule",
+    "seed": 761000219,
+    "schedule": [
+      {
+        "batch": 0
+      },
+      {
+        "batch": 1
+      },
+      {
+        "batch": 2
+      },
+      {
+        "batch": 3
+      },
+      {
+        "batch": 4
+      },
+      {
+        "batch": 5
+      },
+      {
+        "batch": 6
+      },
+      {
+        "batch": 7
+      },
+      {
+        "batch": 8
+      },
+      {
+        "batch": 9
+      },
+      {
+        "batch": 10
+      },
+      {
+        "batch": 11
+      }
+    ]
+  },
+  "authority": {
+    "execution": "ssh_slurm",
+    "remote_execution": true,
+    "network_access": false,
+    "source_changes": false,
+    "github_writes": true
+  },
+  "execution": {
+    "backend": "ssh_slurm",
+    "score": "score.py"
+  },
+  "measurement_unit": "replay_block"
+}
