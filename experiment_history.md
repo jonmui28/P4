@@ -24,5 +24,6 @@
 | PIMA spectral error and missed top candidates | PIMA miss-rate increase when its spectral error exceeded PCA’s was +11.69 percentage points. | [Summary](experiments/p4-pima-spectral-miss-diagnostic-v1.md) · [GitHub issue #20](https://github.com/jonmui28/P4/issues/20) |
 | Restored PIMA XRD loss-weight replay | The mean XRD NRMSE reduction versus restored PIMA was +0.049 normalized error units. | [Summary](experiments/p4-pima-xrd-weight-v1.md) · [GitHub issue #21](https://github.com/jonmui28/P4/issues/21) |
 | P4 property GP mean and uncertainty replay | The log-score gain concentrated in top-decile candidates. All forecast swaps missed the follow-up criterion. | [Summary](experiments/p4-pima-forecast-swap-v1.md) · [GitHub issue #22](https://github.com/jonmui28/P4/issues/22) |
+| P4 PCA structure uncertainty replay | Integrating structure uncertainty gave an inconclusive one-step regret result. | [Summary](experiments/p4-pca-structure-uncertainty-v1.md) · [GitHub issue #23](https://github.com/jonmui28/P4/issues/23) |
 
 The experiment issues and reports link to the corresponding MLflow records.
