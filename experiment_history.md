@@ -29,5 +29,6 @@
 | P4 tuned kernel ridge and structure GP replay | Matérn 3/2 likelihood-tuned GP integrated EI had the lowest mean one-step regret on the archived histories. | [Summary](experiments/p4-pca-tuned-ridge-gp-v1.md) · [GitHub issue #25](https://github.com/jonmui28/P4/issues/25) |
 | P4 sequential validation of tuned structure GP | PCA plus tuned Matérn 3/2 mean had the lowest mean trajectory regret. | [Summary](experiments/p4-synthetic-d-sequential-tuned-structure-v2.md) · [GitHub issue #26](https://github.com/jonmui28/P4/issues/26) |
 | P4 tuned structure policy on experimental archives | Fixed PCA plus ridge gave the clearest exact-target benefit on the Nb-V-Mn-O library. | [Summary](experiments/p4-experimental-structure-replay-v1.md) · [GitHub issue #27](https://github.com/jonmui28/P4/issues/27) |
+| P4 structure errors and acquisition rankings | Actual XRD helped on Synthetic D relative to ridge. Its benefit on Nb-V-Mn-O remained unresolved. | [Summary](experiments/p4-structure-error-mechanism-v1.md) · [GitHub issue #28](https://github.com/jonmui28/P4/issues/28) |
 
 The experiment issues and reports link to the corresponding MLflow records.
