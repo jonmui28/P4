@@ -1,0 +1,20 @@
+[project]
+experiment_id = "p4-cl-xrd-bo"
+framework_version = "0.5.0"
+
+[measurement]
+command = ["{python}", "measurement.py", "{request}", "{response}"]
+timeout_seconds = 600
+source_files = [
+    "prepare.py", "protocol.md", "reference_model.py", "historical_worker.py",
+    "runs/input/replay.npz", "runs/input/manifest.json", "runs/input/attribution-metrics.csv",
+    "runs/input/legacy-controls.json", "runs/input/worker/baseline_score.py",
+]
+
+[mlflow]
+tracking_uri = "http://127.0.0.1:5002"
+experiment_name = "P4"
+
+[experiment_tracking]
+repository = "jonmui28/P4"
+mlflow_url = "http://127.0.0.1:5002"
