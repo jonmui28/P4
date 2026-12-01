@@ -22,5 +22,6 @@
 | Restored PIMA early XRD attribution | Paired PIMA’s top-decile recall gain over the masked encoder was +2.20 percentage points. | [Summary](experiments/p4-pima-xrd-attribution-v1.md) · [GitHub issue #18](https://github.com/jonmui28/P4/issues/18) |
 | Restored PIMA observed-spectrum pairing | Paired minus shuffled top-decile recall was +3.65 percentage points. | [Summary](experiments/p4-pima-observed-xrd-shuffle-v1.md) · [GitHub issue #19](https://github.com/jonmui28/P4/issues/19) |
 | PIMA spectral error and missed top candidates | PIMA miss-rate increase when its spectral error exceeded PCA’s was +11.69 percentage points. | [Summary](experiments/p4-pima-spectral-miss-diagnostic-v1.md) · [GitHub issue #20](https://github.com/jonmui28/P4/issues/20) |
+| Restored PIMA XRD loss-weight replay | The mean XRD NRMSE reduction versus restored PIMA was +0.049 normalized error units. | [Summary](experiments/p4-pima-xrd-weight-v1.md) · [GitHub issue #21](https://github.com/jonmui28/P4/issues/21) |
 
 The experiment issues and reports link to the corresponding MLflow records.
