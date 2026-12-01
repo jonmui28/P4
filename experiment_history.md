@@ -25,5 +25,6 @@
 | Restored PIMA XRD loss-weight replay | The mean XRD NRMSE reduction versus restored PIMA was +0.049 normalized error units. | [Summary](experiments/p4-pima-xrd-weight-v1.md) · [GitHub issue #21](https://github.com/jonmui28/P4/issues/21) |
 | P4 property GP mean and uncertainty replay | The log-score gain concentrated in top-decile candidates. All forecast swaps missed the follow-up criterion. | [Summary](experiments/p4-pima-forecast-swap-v1.md) · [GitHub issue #22](https://github.com/jonmui28/P4/issues/22) |
 | P4 PCA structure uncertainty replay | Integrating structure uncertainty gave an inconclusive one-step regret result. | [Summary](experiments/p4-pca-structure-uncertainty-v1.md) · [GitHub issue #23](https://github.com/jonmui28/P4/issues/23) |
+| P4 structure GP kernel and calibration replay | Length-tuned Matérn 3/2 had the lowest mean held-out log loss on the archived P4 histories. | [Summary](experiments/p4-pca-structure-calibration-v1.md) · [GitHub issue #24](https://github.com/jonmui28/P4/issues/24) |
 
 The experiment issues and reports link to the corresponding MLflow records.
