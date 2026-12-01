@@ -1,0 +1,23 @@
+[project]
+experiment_id = "p4-cl-xrd-bo"
+framework_version = "0.5.0"
+
+[measurement]
+command = ["{python}", "measurement.py", "{request}", "{response}"]
+timeout_seconds = 600
+source_files = [
+    "prepare.py", "settings.py", "fixture.py", "protocol.md",
+    "runs/input/candidate-grid.npz", "runs/input/prior-seeds.json",
+    "runs/input/parity/baselines.npz", "runs/input/parity/tuned.npz", "runs/input/parity/controls.json",
+    "runs/input/worker/generate.py", "runs/input/worker/transfer_models.py",
+    "runs/input/worker/development/prepare.py", "runs/input/worker/sd_policy.py",
+    "runs/input/worker/sd_study.py", "runs/input/worker/tuned_reference.py", "runs/input/worker/ei_reference.py",
+]
+
+[mlflow]
+tracking_uri = "http://127.0.0.1:5002"
+experiment_name = "P4"
+
+[experiment_tracking]
+repository = "jonmui28/P4"
+mlflow_url = "http://127.0.0.1:5002"
