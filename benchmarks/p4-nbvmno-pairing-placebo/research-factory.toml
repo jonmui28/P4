@@ -1,0 +1,20 @@
+[project]
+experiment_id = "p4-cl-xrd-bo"
+framework_version = "0.5.0"
+
+[measurement]
+command = ["{python}", "measurement.py", "{request}", "{response}"]
+timeout_seconds = 720
+source_files = [
+    "prepare.py", "settings.py", "protocol.md", "runs/input/archive-locator.json",
+    "runs/input/start-schedule.json", "runs/input/matched-starts.csv",
+    "runs/input/shuffle-parity.json", "runs/input/worker/sd_policy.py",
+]
+
+[mlflow]
+tracking_uri = "http://127.0.0.1:5002"
+experiment_name = "P4"
+
+[experiment_tracking]
+repository = "jonmui28/P4"
+mlflow_url = "http://127.0.0.1:5002"
