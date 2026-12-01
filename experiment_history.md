@@ -18,5 +18,6 @@
 | PIMA raw-composition geometry diagnostic | Adding raw composition distances improved the paired encoder by 3.95 points but missed the recovery criterion. The shared deficit remains unresolved. | [Summary](experiments/p4-pima-geometry-addback-replay-v1.md) · [GitHub issue #14](https://github.com/jonmui28/P4/issues/14) |
 | PIMA GP Expected Improvement replay | EI increased the paired PIMA model’s mean next-choice regret by 13.12 percentage points versus greedy selection. | [Summary](experiments/p4-pima-expected-improvement-replay-v1.md) · [GitHub issue #15](https://github.com/jonmui28/P4/issues/15) |
 | PIMA held-out cross-modal diagnostic | Normalized held-out XRD error was 0.661 for composition-to-XRD PIMA and 0.257 for PCA plus ridge. The prefix-mean reference is 1.000. | [Summary](experiments/p4-pima-cross-modal-holdout-v1.md) · [GitHub issue #16](https://github.com/jonmui28/P4/issues/16) |
+| PIMA historical-model restoration | Held-out normalized XRD error was 0.341 for the restored PIMA, 0.662 for the P4 pilot, and 0.274 for PCA plus ridge. | [Summary](experiments/p4-pima-historical-restoration-v1.md) · [GitHub issue #17](https://github.com/jonmui28/P4/issues/17) |
 
 The experiment issues and reports link to the corresponding MLflow records.
