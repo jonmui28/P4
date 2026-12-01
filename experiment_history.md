@@ -16,5 +16,6 @@
 | PIMA shared-latent replay | The PIMA-inspired encoder missed both progression criteria and trailed PCA plus ridge by 16.73 percentage points. | [Summary](experiments/p4-pima-shared-latent-replay-v1.md) · [GitHub issue #12](https://github.com/jonmui28/P4/issues/12) |
 | PIMA property-head diagnostic | The trained property head made next-choice regret worse for both encoders after all 960 archived GP choices were reproduced. | [Summary](experiments/p4-pima-property-head-replay-v1.md) · [GitHub issue #13](https://github.com/jonmui28/P4/issues/13) |
 | PIMA raw-composition geometry diagnostic | Adding raw composition distances improved the paired encoder by 3.95 points but missed the recovery criterion. The shared deficit remains unresolved. | [Summary](experiments/p4-pima-geometry-addback-replay-v1.md) · [GitHub issue #14](https://github.com/jonmui28/P4/issues/14) |
+| PIMA GP Expected Improvement replay | EI increased the paired PIMA model’s mean next-choice regret by 13.12 percentage points versus greedy selection. | [Summary](experiments/p4-pima-expected-improvement-replay-v1.md) · [GitHub issue #15](https://github.com/jonmui28/P4/issues/15) |
 
 The experiment issues and reports link to the corresponding MLflow records.
