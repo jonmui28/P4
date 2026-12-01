@@ -20,5 +20,6 @@
 | PIMA held-out cross-modal diagnostic | Normalized held-out XRD error was 0.661 for composition-to-XRD PIMA and 0.257 for PCA plus ridge. The prefix-mean reference is 1.000. | [Summary](experiments/p4-pima-cross-modal-holdout-v1.md) · [GitHub issue #16](https://github.com/jonmui28/P4/issues/16) |
 | PIMA historical-model restoration | Held-out normalized XRD error was 0.341 for the restored PIMA, 0.662 for the P4 pilot, and 0.274 for PCA plus ridge. | [Summary](experiments/p4-pima-historical-restoration-v1.md) · [GitHub issue #17](https://github.com/jonmui28/P4/issues/17) |
 | Restored PIMA early XRD attribution | Paired PIMA’s top-decile recall gain over the masked encoder was +2.20 percentage points. | [Summary](experiments/p4-pima-xrd-attribution-v1.md) · [GitHub issue #18](https://github.com/jonmui28/P4/issues/18) |
+| Restored PIMA observed-spectrum pairing | Paired minus shuffled top-decile recall was +3.65 percentage points. | [Summary](experiments/p4-pima-observed-xrd-shuffle-v1.md) · [GitHub issue #19](https://github.com/jonmui28/P4/issues/19) |
 
 The experiment issues and reports link to the corresponding MLflow records.
