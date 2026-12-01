@@ -34,5 +34,6 @@
 | P4 Nb–V–Mn–O acquisition replay | Mean-only selection did not reveal a separate-scale benefit. Pooled regret effects from swapping GP standard deviations were inconclusive. | [Summary](experiments/p4-nbvmno-ei-swap-v1.md) · [GitHub issue #30](https://github.com/jonmui28/P4/issues/30) |
 | P4 Nb–V–Mn–O PCA dimension replay | Adding PC3 worsened pooled ranking and did not clearly improve regret. The factory recommended retaining two PCs. | [Summary](experiments/p4-nbvmno-pca-dimension-v1.md) · [GitHub issue #31](https://github.com/jonmui28/P4/issues/31) |
 | P4 Nb–V–Mn–O sequential XRD pairing | Intact XRD found the exact target faster than composition alone, while shuffled XRD reached it faster still. | [Summary](experiments/p4-nbvmno-sequential-pairing-v1.md) · [GitHub issue #32](https://github.com/jonmui28/P4/issues/32) |
+| P4 Nb–V–Mn–O shuffle robustness | Shuffled XRD and matched-variance random features both beat intact XRD across four fresh seeds. The direct comparison remained inconclusive. | [Summary](experiments/p4-nbvmno-pairing-placebo-v1.md) · [GitHub issue #33](https://github.com/jonmui28/P4/issues/33) |
 
 The experiment issues and reports link to the corresponding MLflow records.
