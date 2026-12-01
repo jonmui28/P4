@@ -1,0 +1,120 @@
+{
+  "schema_version": 2,
+  "charter_id": "p4-structure-error-mechanism-v1",
+  "experiment_id": "p4-cl-xrd-bo",
+  "framework_version": "0.5.0",
+  "goal": {
+    "question": "Does actual candidate XRD change which predictor gives better choices and does the phase error direction explain the synthetic effect?",
+    "hypothesis": "The orientation of structure errors relative to property-relevant phase directions can change expected improvement under matched histories.",
+    "objective": {
+      "name": "prediction_sets",
+      "direction": "maximize"
+    }
+  },
+  "inputs": {
+    "start": [
+      0,
+      23
+    ]
+  },
+  "initial_dataset": null,
+  "observations": [
+    "prediction_sets",
+    "new_acquisitions",
+    "physical_measurements"
+  ],
+  "budget": {
+    "max_total_measurements": 24,
+    "max_new_measurements": 24
+  },
+  "policy": {
+    "type": "fixed_schedule",
+    "seed": 17292678,
+    "schedule": [
+      {
+        "start": 0
+      },
+      {
+        "start": 1
+      },
+      {
+        "start": 2
+      },
+      {
+        "start": 3
+      },
+      {
+        "start": 4
+      },
+      {
+        "start": 5
+      },
+      {
+        "start": 6
+      },
+      {
+        "start": 7
+      },
+      {
+        "start": 8
+      },
+      {
+        "start": 9
+      },
+      {
+        "start": 10
+      },
+      {
+        "start": 11
+      },
+      {
+        "start": 12
+      },
+      {
+        "start": 13
+      },
+      {
+        "start": 14
+      },
+      {
+        "start": 15
+      },
+      {
+        "start": 16
+      },
+      {
+        "start": 17
+      },
+      {
+        "start": 18
+      },
+      {
+        "start": 19
+      },
+      {
+        "start": 20
+      },
+      {
+        "start": 21
+      },
+      {
+        "start": 22
+      },
+      {
+        "start": 23
+      }
+    ]
+  },
+  "authority": {
+    "execution": "ssh_slurm",
+    "remote_execution": true,
+    "network_access": false,
+    "source_changes": false,
+    "github_writes": true
+  },
+  "execution": {
+    "backend": "ssh_slurm",
+    "score": "score.py"
+  },
+  "measurement_unit": "replay_block"
+}
