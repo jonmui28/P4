@@ -85,7 +85,7 @@ def evaluate(responses, datasets, schedules):
             "candidates":len(x),"channels":len(q),"units":DATASETS[name][-1],
             "exact_target":float(best),"exact_candidates":int(np.count_nonzero(y==best)),
             "near_target":float(best-0.05*span),"near_candidates":int(np.count_nonzero(y>=best-0.05*span)),
-            "initial_exact_hits":sum(float(y[start].max())==best for start in schedules[name]),
+            "initial_exact_hits":int(sum(float(y[start].max())==best for start in schedules[name])),
             "arms":by_arm,"contrasts":contrasts,
         }
         metrics.update({f"{name}.{arm}.{key}":{"mean":value} for arm,stats in by_arm.items()
