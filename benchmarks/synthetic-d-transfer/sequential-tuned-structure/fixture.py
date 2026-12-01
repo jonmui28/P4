@@ -35,6 +35,17 @@ def qualify(fractions, scans, y):
     return None
 
 
+def matched_starts(x, slot):
+    for attempt in range(32):
+        design_seed = START_SEED + slot + attempt * LIBRARY_COUNT
+        try:
+            return starts_from_grid(x, design_seed), design_seed, attempt
+        except ValueError as error:
+            if str(error) != "The frozen schedule needs 12 distinct ordered starting designs.":
+                raise
+    raise ValueError("A library could not generate 12 distinct ordered starts.")
+
+
 def stage(preflight):
     x, q = load_reference(INPUT / "candidate-grid.npz")
     basis = fingerprints(q)
@@ -58,10 +69,11 @@ def stage(preflight):
             raise ValueError("A fresh library failed the frozen acceptance rule.")
         spectra.append(scans)
         values.append(y)
-        design_seed = START_SEED + slot
-        starts.append(starts_from_grid(x, design_seed))
+        design, design_seed, start_retries = matched_starts(x, slot)
+        starts.append(design)
         libraries.append({"id": f"tuned-d-{slot + 1:02d}", "phase_seed": str(phase_seed),
-                          "property_seed": str(property_seed), "start_seed": design_seed, "attempt": attempt})
+                          "property_seed": str(property_seed), "start_seed": design_seed, "attempt": attempt,
+                          "start_seed_retries": start_retries})
     if np.shape(starts) != (LIBRARY_COUNT, START_COUNT, INITIAL):
         raise ValueError("The matched start array has the wrong shape.")
     dataset = array_archive(x2=x, q=q, xrd=spectra, y=values, starts=starts)
