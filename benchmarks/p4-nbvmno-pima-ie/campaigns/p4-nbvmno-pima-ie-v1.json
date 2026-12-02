@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "charter_id": "p4-nbvmno-pima-ie-v1",
+  "experiment_id": "p4-cl-xrd-bo",
+  "framework_version": "0.5.0",
+  "goal": {
+    "question": "Does correct XRD pairing change the effect of integrating the PIMA latent distribution in NbVMnO BO?",
+    "hypothesis": "The reduction in fixed-budget regret from integrated EI is greater with intact XRD pairing.",
+    "objective": {"name": "trajectories", "direction": "maximize"}
+  },
+  "inputs": {"block": [0, 11]},
+  "initial_dataset": null,
+  "observations": ["trajectories", "retrospective_slots", "physical_measurements"],
+  "budget": {"max_total_measurements": 12, "max_new_measurements": 12},
+  "policy": {
+    "type": "fixed_schedule", "seed": 21714112,
+    "schedule": [{"block": 0}, {"block": 1}, {"block": 2}, {"block": 3}, {"block": 4}, {"block": 5},
+                 {"block": 6}, {"block": 7}, {"block": 8}, {"block": 9}, {"block": 10}, {"block": 11}]
+  },
+  "authority": {"execution": "ssh_slurm", "remote_execution": true, "network_access": false, "source_changes": false, "github_writes": true},
+  "execution": {"backend": "ssh_slurm", "score": "score.py"},
+  "measurement_unit": "replay_block"
+}
