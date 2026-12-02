@@ -37,5 +37,6 @@
 | P4 Nb–V–Mn–O shuffle robustness | Shuffled XRD and matched-variance random features both beat intact XRD across four fresh seeds. The direct comparison remained inconclusive. | [Summary](experiments/p4-nbvmno-pairing-placebo-v1.md) · [GitHub issue #33](https://github.com/jonmui28/P4/issues/33) |
 | P4 actual-XRD additive structure kernel | Actual XRD improved early next-choice regret on Nb–V–Mn–O. Synthetic D gains grew with the known structural contribution. | [Summary](experiments/p4-actual-xrd-additive-v1.md) · [GitHub issue #34](https://github.com/jonmui28/P4/issues/34) |
 | P4 masked XRD forecast replay | The observed-only forecast missed the retention rule. Three early switches accounted for most of the measured-XRD regret advantage lost. | [Summary](experiments/p4-masked-xrd-forecast-v1.md) · [GitHub issue #35](https://github.com/jonmui28/P4/issues/35) |
+| P4 inferred XRD regimes versus spectrum forecasts | Neither XRD forecast beat composition-only on mean trajectory regret. The regime control had no clear head-to-head advantage. | [Summary](experiments/p4-xrd-regimes-vs-spectra-v1.md) · [GitHub issue #36](https://github.com/jonmui28/P4/issues/36) |
 
 The experiment issues and reports link to the corresponding MLflow records.
