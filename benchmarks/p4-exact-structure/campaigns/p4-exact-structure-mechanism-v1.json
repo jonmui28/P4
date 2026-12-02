@@ -1,0 +1,84 @@
+{
+  "schema_version": 2,
+  "charter_id": "p4-exact-structure-mechanism-v1",
+  "experiment_id": "p4-cl-xrd-bo",
+  "framework_version": "0.5.0",
+  "goal": {
+    "question": "Where does the structure-aware Synthetic D optimization policy lose value over a fixed budget: candidate PCA-score forecasts, structural feature geometry, or downstream property modeling?",
+    "hypothesis": "Exact candidate PCA scores can improve sequential decisions over forecasts; a matched true-phase-fraction arm separates candidate information from feature geometry.",
+    "objective": {
+      "name": "new_trajectories",
+      "direction": "maximize"
+    }
+  },
+  "inputs": {
+    "start": [
+      0,
+      11
+    ]
+  },
+  "initial_dataset": null,
+  "observations": [
+    "trajectories",
+    "new_trajectories",
+    "physical_measurements"
+  ],
+  "budget": {
+    "max_total_measurements": 12,
+    "max_new_measurements": 12
+  },
+  "policy": {
+    "type": "fixed_schedule",
+    "seed": 140737,
+    "schedule": [
+      {
+        "start": 0
+      },
+      {
+        "start": 1
+      },
+      {
+        "start": 2
+      },
+      {
+        "start": 3
+      },
+      {
+        "start": 4
+      },
+      {
+        "start": 5
+      },
+      {
+        "start": 6
+      },
+      {
+        "start": 7
+      },
+      {
+        "start": 8
+      },
+      {
+        "start": 9
+      },
+      {
+        "start": 10
+      },
+      {
+        "start": 11
+      }
+    ]
+  },
+  "authority": {
+    "execution": "ssh_slurm",
+    "remote_execution": true,
+    "network_access": false,
+    "source_changes": false,
+    "github_writes": true
+  },
+  "execution": {
+    "backend": "ssh_slurm",
+    "score": "score.py"
+  },
+  "measurement_unit": "replay_block"
+}
