@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "charter_id": "p4-pima-sequential-ei-v1",
+  "experiment_id": "p4-cl-xrd-bo",
+  "framework_version": "0.5.0",
+  "goal": {
+    "question": "Does propagating the frozen PIMA latent distribution into EI improve sequential Synthetic D optimization at an equal measurement budget?",
+    "hypothesis": "Integrated EI yields lower best-so-far regret at 20 observations than mean-only EI.",
+    "objective": {"name": "paired_trajectories", "direction": "maximize"}
+  },
+  "inputs": {"start": [0, 7]},
+  "initial_dataset": null,
+  "observations": ["paired_trajectories", "adaptive_slots", "physical_measurements"],
+  "budget": {"max_total_measurements": 8, "max_new_measurements": 8},
+  "policy": {
+    "type": "fixed_schedule",
+    "seed": 17292678,
+    "schedule": [{"start": 0}, {"start": 1}, {"start": 2}, {"start": 3}, {"start": 4}, {"start": 5}, {"start": 6}, {"start": 7}]
+  },
+  "authority": {"execution": "ssh_slurm", "remote_execution": true, "network_access": false, "source_changes": false, "github_writes": true},
+  "execution": {"backend": "ssh_slurm", "score": "score.py"},
+  "measurement_unit": "replay_block"
+}
