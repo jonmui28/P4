@@ -14,7 +14,7 @@ Use the same composition-only histories at 10 and 20 observations. Nb–V–Mn�
 
 All 240 ratio-1 fits reproduced the original GP. The shared-scale ridge and actual-XRD choices, ranks, hits, regret and ridge score RMSE also reproduced the #28 records on all 240 prefixes.
 
-[Protocol and decision rule](../benchmarks/p4-property-block-scales/protocol.md) · [Executable charter](../benchmarks/p4-property-block-scales/campaigns/p4-property-block-scales-v1.json) · [Previous replay](p4-structure-error-mechanism-v1.md) · [Rasmussen and Williams, GP covariance functions](https://gaussianprocess.org/gpml/chapters/RW4.pdf) · [Jones et al., expected improvement](https://doi.org/10.1023/A%3A1008306431147)
+[Protocol and decision rule](../benchmarks/p4-property-block-scales/protocol.md) · [Executable charter](../benchmarks/p4-property-block-scales/campaigns/p4-property-block-scales-v1.json) · [Previous replay](0028-p4-structure-error-mechanism-v1.md) · [Rasmussen and Williams, GP covariance functions](https://gaussianprocess.org/gpml/chapters/RW4.pdf) · [Jones et al., expected improvement](https://doi.org/10.1023/A%3A1008306431147)
 
 ## Replay results
 

@@ -14,7 +14,7 @@ Keep the same 48 ordered ten-point starts, maximum of 60 evaluations and origina
 
 The primary endpoint is the restricted mean time to the exact archived optimum. A miss counts as 60 evaluations. Hit fractions, mean trajectory regret, and terminal regret are secondary. To obtain each pooled 95% interval, average the four new seeds within each start and resample the 48 matched starts. Report the range of seed means separately. The original shuffle seed is a historical reference. The intervals are conditional on the four seeds and this measured library.
 
-[Protocol](../benchmarks/p4-nbvmno-pairing-placebo/protocol.md) · [Executable charter](../benchmarks/p4-nbvmno-pairing-placebo/campaigns/p4-nbvmno-pairing-placebo-v1.json) · [Measured pairing replay #32](p4-nbvmno-sequential-pairing-v1.md)
+[Protocol](../benchmarks/p4-nbvmno-pairing-placebo/protocol.md) · [Executable charter](../benchmarks/p4-nbvmno-pairing-placebo/campaigns/p4-nbvmno-pairing-placebo-v1.json) · [Measured pairing replay #32](0032-p4-nbvmno-sequential-pairing-v1.md)
 
 ## Verification and results
 

@@ -14,7 +14,7 @@ The regime policy clusters only the observed square-root intensity profiles usin
 
 On the 48 fixed #35 histories, score the three deployable policies and two evaluator-only controls. The actual-spectrum control supplies archived candidate XRD. The actual-regime control assigns the archived candidate pattern to the nearest centroid learned from observed spectra. These controls measure individual choices made with additional candidate information. On the 48 matched starting sets from #32, each of the three deployable policies receives the same 10 initial observations and makes 50 adaptive choices using its own history. Those replays measure performance through the entire budget.
 
-[Protocol](../benchmarks/p4-xrd-regimes-vs-spectra/protocol.md) · [Executable charter](../benchmarks/p4-xrd-regimes-vs-spectra/campaigns/p4-xrd-regimes-vs-spectra-v1.json) · [P4 whole-spectrum replay #35](p4-masked-xrd-forecast-v1.md) · [CAMEO](https://doi.org/10.1038/s41467-020-19597-w)
+[Protocol](../benchmarks/p4-xrd-regimes-vs-spectra/protocol.md) · [Executable charter](../benchmarks/p4-xrd-regimes-vs-spectra/campaigns/p4-xrd-regimes-vs-spectra-v1.json) · [P4 whole-spectrum replay #35](0035-p4-masked-xrd-forecast-v1.md) · [CAMEO](https://doi.org/10.1038/s41467-020-19597-w)
 
 ## Fixed-history diagnostic
 

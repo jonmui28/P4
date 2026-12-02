@@ -12,7 +12,7 @@ Did the higher XRD loss weight improve expected improvement by changing the prop
 
 Compare the sealed restored PIMA forecasts at XRD loss weight 1.5 with the forecasts at weight 3.0 from issue 21. Cross their saved means and latent standard deviations in all four combinations. Lock each next choice under the original expected-improvement rule before using held-out synthetic truth for scoring. This produced 768 one-step selections from 192 matched forecasts at 10 and 20 observations across eight opened Synthetic D libraries. Both original pairs reproduced the archived expected-improvement choices, regret and negative log predictive density. The replay used zero new simulated acquisitions, physical measurements or model fits.
 
-The exact archived inputs and decision procedure are described in the protocol and the two original experiment reports. [Protocol](../benchmarks/pima-forecast-swap/protocol.md) · [Charter](../benchmarks/pima-forecast-swap/campaigns/p4-pima-forecast-swap-v1.json) · [Restored PIMA](p4-pima-historical-restoration-v1.md) · [Weight comparison](p4-pima-xrd-weight-v1.md)
+The exact archived inputs and decision procedure are described in the protocol and the two original experiment reports. [Protocol](../benchmarks/pima-forecast-swap/protocol.md) · [Charter](../benchmarks/pima-forecast-swap/campaigns/p4-pima-forecast-swap-v1.json) · [Restored PIMA](0017-p4-pima-historical-restoration-v1.md) · [Weight comparison](0021-p4-pima-xrd-weight-v1.md)
 
 ## Results
 

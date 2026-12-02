@@ -12,7 +12,7 @@ Experiment #34 used actual candidate spectra in an additive property GP. This te
 
 Forecast spectra by Gaussian-weighted averaging of observed square-root intensities in composition space. Select the bandwidth by leave-one-out squared Hellinger loss on the observed spectra and normalize the resulting vector to unit norm. Save forecast mixtures, modeled property means, standard deviations and decisions before evaluation. Score actual candidate XRD in the same GP, then join archived properties. The scorer reproduced the baseline and actual-XRD choices, regret and ranking metrics from #34 for all 48 histories. It also reproduced every sealed forecast choice.
 
-[Protocol and decision rule](../benchmarks/p4-masked-xrd-forecast/protocol.md) · [Executable charter](../benchmarks/p4-masked-xrd-forecast/campaigns/p4-masked-xrd-forecast-v1.json) · [Actual-XRD replay #34](p4-actual-xrd-additive-v1.md)
+[Protocol and decision rule](../benchmarks/p4-masked-xrd-forecast/protocol.md) · [Executable charter](../benchmarks/p4-masked-xrd-forecast/campaigns/p4-masked-xrd-forecast-v1.json) · [Actual-XRD replay #34](0034-p4-actual-xrd-additive-v1.md)
 
 ## Results
 

@@ -14,7 +14,7 @@ Construct 48 new ten-specimen maximin starting sets using composition alone. Exc
 
 The primary endpoint is mean evaluations to the exact archived optimum, restricted to 60. A miss is charged 60 and an initialization hit counts at 10. Report the hit fraction separately because a hit at 60 also counts as 60 on the primary endpoint. Secondary outcomes are mean best-so-far regret over evaluations 11–60 and terminal regret, in percentage points of the full archived property range. Report pointwise 95% intervals using 20,000 paired bootstrap resamples of whole starts. The evidence rule requires positive lower bounds against both controls on time to the optimum.
 
-[Protocol](../benchmarks/p4-nbvmno-sequential-pairing/protocol.md) · [Executable charter](../benchmarks/p4-nbvmno-sequential-pairing/campaigns/p4-nbvmno-sequential-pairing-v1.json) · [Measured sequential replay #27](p4-experimental-structure-replay-v1.md) · [Synthetic D pairing replay #11](p4-synthetic-d-sequential-pairing-v1.md)
+[Protocol](../benchmarks/p4-nbvmno-sequential-pairing/protocol.md) · [Executable charter](../benchmarks/p4-nbvmno-sequential-pairing/campaigns/p4-nbvmno-sequential-pairing-v1.json) · [Measured sequential replay #27](0027-p4-experimental-structure-replay-v1.md) · [Synthetic D pairing replay #11](0011-p4-synthetic-d-sequential-pairing-v1.md)
 
 ## Verification and results
 

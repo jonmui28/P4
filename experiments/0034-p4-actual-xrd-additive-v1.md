@@ -12,7 +12,7 @@ Can diffraction-pattern similarity help the property GP choose a better candidat
 
 For Synthetic D, verify the exact archived phase maps, patterns and generator. Compare the original objective `direct + structural` with two counterfactuals where the structural contribution is absent or scaled to share the direct term's marginal standard deviation. Keep the phase map, candidate compositions and histories fixed. An additional synthetic arm uses exact phase fractions instead of spectra for the structural covariance. The composition-only task gets harder as the objective changes, so each comparison is against its baseline for that same objective.
 
-[Protocol](../benchmarks/p4-actual-xrd-additive/protocol.md) · [Executable charter](../benchmarks/p4-actual-xrd-additive/campaigns/p4-actual-xrd-additive-v1.json) · [Prior mechanism replay #28](p4-structure-error-mechanism-v1.md) · [Additive Gaussian processes](https://papers.nips.cc/paper_files/paper/2011/hash/4c5bde74a8f110656874902f07378009-Abstract.html) · [Expected improvement](https://doi.org/10.1023/A%3A1008306431147)
+[Protocol](../benchmarks/p4-actual-xrd-additive/protocol.md) · [Executable charter](../benchmarks/p4-actual-xrd-additive/campaigns/p4-actual-xrd-additive-v1.json) · [Prior mechanism replay #28](0028-p4-structure-error-mechanism-v1.md) · [Additive Gaussian processes](https://papers.nips.cc/paper_files/paper/2011/hash/4c5bde74a8f110656874902f07378009-Abstract.html) · [Expected improvement](https://doi.org/10.1023/A%3A1008306431147)
 
 ## Results
 

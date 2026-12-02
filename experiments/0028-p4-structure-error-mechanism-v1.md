@@ -11,7 +11,7 @@ Does replacing predicted XRD scores with actual candidate scores change optimiza
 ## Design
 
 Replay the 10- and 20-observation composition-only prefixes from issues 26 and 27. This gives 192 Synthetic D prefixes across eight libraries and 48 prefixes from one measured Nb-V-Mn-O library. Fit each prefix's PCA basis, scale, and property GP using its observed rows. Seal both deployable predictors and decisions before the evaluator projects actual candidate spectra into that basis. The evaluator substitutes actual XRD scores in the same already fitted property GP. It uses true properties after selecting the candidate. The replay adds zero synthetic acquisitions and zero physical measurements.
-[Protocol](../benchmarks/structure-error-mechanism/protocol.md) · [Charter](../benchmarks/structure-error-mechanism/campaigns/p4-structure-error-mechanism-v1.json) · [Synthetic D archive](p4-synthetic-d-sequential-tuned-structure-v2.md) · [Measured archive](p4-experimental-structure-replay-v1.md) · [Jones et al. on expected improvement](https://doi.org/10.1023/A%3A1008306431147)
+[Protocol](../benchmarks/structure-error-mechanism/protocol.md) · [Charter](../benchmarks/structure-error-mechanism/campaigns/p4-structure-error-mechanism-v1.json) · [Synthetic D archive](0026-p4-synthetic-d-sequential-tuned-structure-v2.md) · [Measured archive](0027-p4-experimental-structure-replay-v1.md) · [Jones et al. on expected improvement](https://doi.org/10.1023/A%3A1008306431147)
 
 ## Predicted and actual XRD choices
 

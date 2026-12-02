@@ -14,7 +14,7 @@ Fit one PCA basis per history using only observed spectra. Retain three componen
 
 Both two-PC arms reproduced the #29 choices, rankings, regret, exact hits and scale ratios across all 48 histories. Every 10-observation prefix had observed PCA rank 9 and every 20-observation prefix had rank 19. The median fraction of observed spectral variance explained by PC3 was 15.5% at 10 observations and 13.6% at 20 observations. With full numerical support, the rank-gated and rank-supported results coincide.
 
-[Protocol](../benchmarks/p4-nbvmno-pca-dimension/protocol.md) · [Executable charter](../benchmarks/p4-nbvmno-pca-dimension/campaigns/p4-nbvmno-pca-dimension-v1.json) · [Block-scale replay #29](p4-property-block-scales-v1.md) · [EI replay #30](p4-nbvmno-ei-swap-v1.md)
+[Protocol](../benchmarks/p4-nbvmno-pca-dimension/protocol.md) · [Executable charter](../benchmarks/p4-nbvmno-pca-dimension/campaigns/p4-nbvmno-pca-dimension-v1.json) · [Block-scale replay #29](0029-p4-property-block-scales-v1.md) · [EI replay #30](0030-p4-nbvmno-ei-swap-v1.md)
 
 ## Results
 
@@ -42,6 +42,6 @@ Adding PC3 changed 19 of 48 shared-scale choices (9 better and 10 worse) and 26 
 
 ## Interpretation
 
-The third component explained a noticeable share of observed spectral variance, with no clear average next-choice benefit under either fitted GP. Retain two PCs as the reference for this pipeline. The design tests adding PC3 together with the standard block normalization and GP refit. It leaves the value of PC3 at a different weight and that of other spectral representations unresolved. The results concern the next choice with actual query XRD on one library. The earlier deployable two-PC and ridge result in #27 came from complete sequential trajectories with predicted XRD and answers a different question. [Measured sequential replay #27](p4-experimental-structure-replay-v1.md)
+The third component explained a noticeable share of observed spectral variance, with no clear average next-choice benefit under either fitted GP. Retain two PCs as the reference for this pipeline. The design tests adding PC3 together with the standard block normalization and GP refit. It leaves the value of PC3 at a different weight and that of other spectral representations unresolved. The results concern the next choice with actual query XRD on one library. The earlier deployable two-PC and ridge result in #27 came from complete sequential trajectories with predicted XRD and answers a different question. [Measured sequential replay #27](0027-p4-experimental-structure-replay-v1.md)
 
 The factory results analyst and next-step proposer recommend stopping the PC3 branch on this library. The early improvement in rank with separate scales leaves open an effect on a full sequential campaign, but the inconclusive early regret result and poorer later ranking are insufficient grounds to advance PC3. The factory analysis and decision are in MLflow under `factory_follow_up`.

@@ -16,7 +16,7 @@ Replay the frozen composition-only, PCA plus fixed RBF ridge, and likelihood-tun
 Each policy gets the same 24 composition-based starts per objective. Each start has ten observed candidates. Policies then make 50 adaptive choices from their own revealed data. The XRD policies fit PCA on measured spectra and query using predicted score means. The optimizer receives neither the archived target nor unselected spectra or outcomes. The Locust job verified all four archive checksums and reproduced 24 issue-26 decisions before replay. The full run scored 288 trajectories and 17,280 archived slots with zero physical measurements.
 Locust scoring job 177354 recovered all 24 sealed blocks after a NumPy-integer JSON serialization error in the original scorer. The recovery reused every choice and outcome from the original trajectory job.
 
-[Protocol](../benchmarks/experimental-structure-replay/protocol.md) · [Charter](../benchmarks/experimental-structure-replay/campaigns/p4-experimental-structure-replay-v1.json) · [Frozen Synthetic D policy](p4-synthetic-d-sequential-tuned-structure-v2.md)
+[Protocol](../benchmarks/experimental-structure-replay/protocol.md) · [Charter](../benchmarks/experimental-structure-replay/campaigns/p4-experimental-structure-replay-v1.json) · [Frozen Synthetic D policy](0026-p4-synthetic-d-sequential-tuned-structure-v2.md)
 
 ## Time to the archived target
 

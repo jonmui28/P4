@@ -12,7 +12,7 @@ P4 #29's separate length scales improved the rank of the best eligible Nb–V–
 
 Reuse the sealed two-PC GP fits at 10 and 20 observations, and keep eligible pools, the incumbent and tie handling fixed. Project actual candidate XRD into the saved PCA basis for evaluation. For each GP, choose the candidate with the highest mean, the highest native EI, and the highest EI after replacing its candidate-wise standard deviations with the other GP's. Save these decisions before scoring against archived properties. Both native EI arms reproduced choice, regret, rank and optimum-hit checks from #29 on all 48 prefixes.
 
-[Protocol](../benchmarks/p4-nbvmno-ei-swap/protocol.md) · [Executable charter](../benchmarks/p4-nbvmno-ei-swap/campaigns/p4-nbvmno-ei-swap-v1.json) · [P4 #29 report](p4-property-block-scales-v1.md) · [Jones et al. on expected improvement](https://doi.org/10.1023/A%3A1008306431147)
+[Protocol](../benchmarks/p4-nbvmno-ei-swap/protocol.md) · [Executable charter](../benchmarks/p4-nbvmno-ei-swap/campaigns/p4-nbvmno-ei-swap-v1.json) · [P4 #29 report](0029-p4-property-block-scales-v1.md) · [Jones et al. on expected improvement](https://doi.org/10.1023/A%3A1008306431147)
 
 ## Main comparison
 
