@@ -48,3 +48,7 @@ The scalar changes the width of the latent prediction regions. Forecast centers 
 The sequential integrated-EI comparison was held at the calibration gate for this uncertainty model.
 
 The per-prefix metrics and full checkpoint summaries are available in the MLflow campaign_summary folder. The factory plan review is under factory_plan_review.
+
+## Factory follow-up
+
+The results analyst and next-step proposer recommend keeping mean-only EI as the reference and stopping the integrated-EI branch for this covariance. The proposed residual audit would use the saved forecasts to check whether a few extreme errors dominate the variance multiplier or whether errors vary systematically with the predicted variance or latent direction. The audit is a proposal and would use zero new acquisitions. The role outputs and evidence are archived under factory_follow_up in MLflow.
