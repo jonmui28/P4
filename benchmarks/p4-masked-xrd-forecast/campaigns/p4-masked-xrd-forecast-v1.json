@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "charter_id": "p4-masked-xrd-forecast-v1",
+  "experiment_id": "p4-cl-xrd-bo",
+  "framework_version": "0.5.0",
+  "goal": {
+    "question": "Does observed-only spectrum forecasting retain the actual-XRD one-step gain of the frozen additive GP on Nb-V-Mn-O?",
+    "hypothesis": "Forecast candidate spectra retain the measured one-step benefit over composition with at most two percentage points of loss versus actual XRD.",
+    "objective": {
+      "name": "prefixes",
+      "direction": "maximize"
+    }
+  },
+  "inputs": {
+    "batch": [
+      0,
+      1
+    ]
+  },
+  "initial_dataset": null,
+  "observations": [
+    "prefixes",
+    "physical_measurements",
+    "new_acquisitions"
+  ],
+  "budget": {
+    "max_total_measurements": 1,
+    "max_new_measurements": 1
+  },
+  "policy": {
+    "type": "fixed_schedule",
+    "seed": 140736,
+    "schedule": [
+      {
+        "batch": 0
+      }
+    ]
+  },
+  "authority": {
+    "execution": "ssh_slurm",
+    "remote_execution": true,
+    "network_access": false,
+    "source_changes": false,
+    "github_writes": true
+  },
+  "execution": {
+    "backend": "ssh_slurm",
+    "score": "score.py"
+  },
+  "measurement_unit": "replay_block"
+}
