@@ -40,3 +40,20 @@
 | P4 inferred XRD regimes versus spectrum forecasts | Neither XRD forecast beat composition-only on mean trajectory regret. The regime control had no clear head-to-head advantage. | [Summary](experiments/0036-p4-xrd-regimes-vs-spectra-v1.md) · [GitHub issue #36](https://github.com/jonmui28/P4/issues/36) |
 
 The experiment issues and reports link to the corresponding MLflow records.
+
+<!-- p4-20261203-difficulty-ledger -->
+## Difficulty matching and paired XRD continuation
+
+| Experiment | Outcome | Records |
+| --- | --- | --- |
+| #42 Initial difficulty calibration | Width 0.06 was the only candidate to pass. Its regret gap was 0.91 pp and its exact-hit-rate gap was 2.78 pp. Freeze that width for independent validation. | [Report](experiments/0042-p4-initial-difficulty-calibration.md) · [GitHub issue](https://github.com/jonmui28/P4/issues/42) |
+| #43 Initial held-out difficulty check | The 5.17 pp regret gap exceeded the 4 pp limit. Headroom and the exact-hit-rate gap passed. The XRD comparison stayed closed. | [Report](experiments/0043-p4-initial-difficulty-holdout.md) · [GitHub issue](https://github.com/jonmui28/P4/issues/43) |
+| #44 Independent check of width 0.06 | The independent panel missed the regret and hit-rate gates. The unlinked objective was easier on this panel and harder on the earlier holdout. The pooled average masks that reversal. | [Report](experiments/0044-p4-locked-width-transfer.md) · [GitHub issue](https://github.com/jonmui28/P4/issues/44) |
+| #45 Difficulty calibration across two folds | Five widths qualified. The rule selected 0.0525, with a 1.37 pp pooled regret gap and equal pooled hit rates. | [Report](experiments/0045-p4-fold-robust-difficulty-calibration.md) · [GitHub issue](https://github.com/jonmui28/P4/issues/45) |
+| #46 Fresh validation of width 0.0525 | The 7.30 pp regret gap exceeded the 4 pp limit. The matched XRD branch stayed closed. The next slot used the predefined linked-only comparison. | [Report](experiments/0046-p4-fresh-difficulty-validation.md) · [GitHub issue](https://github.com/jonmui28/P4/issues/46) |
+| #47 Sequential XRD pairing on the linked objective | Intact XRD beat the global shuffle by 6.33 pp. Its 1.92 pp gain over x2-only was uncertain at the adjusted 97.5% interval. | [Report](experiments/0047-p4-linked-xrd-pairing.md) · [GitHub issue](https://github.com/jonmui28/P4/issues/47) |
+| #48 Independent linked-only XRD comparison | Intact XRD reduced adaptive regret by 2.47 pp versus x2-only and 6.42 pp versus global shuffling. Both adjusted intervals excluded zero. | [Report](experiments/0048-p4-independent-linked-xrd-pairing.md) · [GitHub issue](https://github.com/jonmui28/P4/issues/48) |
+| #49 Local versus global XRD shuffling | The local shuffle moved spectra about 0.305 simplex units on average versus 0.676 for the global shuffle. Intact XRD beat the closer shuffle by 5.95 pp. This control alone cannot establish a composition-independent causal effect. | [Report](experiments/0049-p4-local-xrd-derangement.md) · [GitHub issue](https://github.com/jonmui28/P4/issues/49) |
+| #50 Sequential XRD feature scaling | Halving the scale reduced the intact-over-shuffled advantage by 3.18 pp. The shuffled policy improved more than the intact policy changed. | [Report](experiments/0050-p4-sequential-xrd-feature-scale.md) · [GitHub issue](https://github.com/jonmui28/P4/issues/50) |
+| #51 Exact versus forecast XRD at two feature scales | Exact spectra reduced one-step regret by 1.26 pp at full scale and 0.55 pp at half scale. The interval for the scale interaction included zero. | [Report](experiments/0051-p4-xrd-forecast-by-scale.md) · [GitHub issue](https://github.com/jonmui28/P4/issues/51) |
+<!-- /p4-20261203-difficulty-ledger -->
